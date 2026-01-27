@@ -1,1 +1,82 @@
-<p>hai</p>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Tugas Saya</title>
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 600px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            padding: 30px;
+            text-align: center;
+            animation: fadeIn 1s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #667eea;
+            margin-bottom: 20px;
+        }
+        .bukti-img {
+            width: 100%;
+            max-width: 400px;
+            border-radius: 10px;
+            margin-top: 20px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            color: #667eea;
+        }
+        p {
+            font-size: 1.2em;
+            margin-bottom: 20px;
+        }
+        .card {
+            background: #f9f9f9;
+            border-radius: 10px;
+            padding: 20px;
+            margin-top: 20px;
+        }
+        .card h2 {
+            color: #764ba2;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img src="https://i.ibb.co.com/kVypSQtF/IMG-20250729-084841.jpg" alt="Tugas PKN" class="profile-img">
+        <h1>Tempat Pengumpulan tugas Haidar 9B</h1>
+        <p>Selamat datang bapak/ibu guru di website Muhammad Haidar Syaripudin kelas 9B untuk mengumpulkan dan menampilkan tugas dari kalian. Berikut adalah bukti penyelesaian tugas terbaru saya.</p>
+        
+        <div class="card">
+            <h2>Bukti Penyelesaian Tugas</h2>
+            <p>Tugas telah dikerjakan dengan baik. Berikut foto bukti:</p>
+            <img src="https://i.ibb.co.com/W4c1Zzhr/IMG-20260127-124150.jpg" alt="Foto Bukti Tugas" class="bukti-img">
+        </div>
+        
+        <p style="margin-top: 30px; font-size: 0.9em; color: #666;">Website ini dibuat untuk keperluan M.Haidar.S.</p>
+    </div>
+</body>
+</html>
